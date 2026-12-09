@@ -1,0 +1,6 @@
+analyze 284
+:trace on
+analyze 6
+binomfact 10 3
+binomfact 20 10
+analyze abc
