@@ -1,0 +1,7 @@
+# Wyniki kompilacji GHC
+*.o
+*.hi
+/hasklab
+/hasklab.exe
+# Paczka do oddania na eNauczanie
+*.zip
